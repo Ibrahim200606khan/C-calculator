@@ -1,1 +1,1 @@
-# C-calculator
+Elementary calculator built in c
